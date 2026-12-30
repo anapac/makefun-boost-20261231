@@ -1,4 +1,4 @@
-// Thursday tide gauge for the 31 December 2026 Boost round.
+// Thursday tide gauge for the 31 December 2026 Boost round, revised.
 // Reads POSTS.json beside this file, checks the post ids form a
 // rising sequence of at most four, copies the file to the output
 // directory the grader names, and prints one summary line.
