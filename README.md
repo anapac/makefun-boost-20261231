@@ -13,6 +13,7 @@ and each post is submitted as soon as it lands.
 ## Posts
 
 - https://x.com/leo_thoomaz/status/2138412049864740980
+- https://x.com/leo_thoomaz/status/2138427455950197199
 
 ## Run
 
