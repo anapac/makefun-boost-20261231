@@ -14,6 +14,7 @@ and each post is submitted as soon as it lands.
 
 - https://x.com/leo_thoomaz/status/2138412049864740980
 - https://x.com/leo_thoomaz/status/2138427455950197199
+- https://x.com/leo_thoomaz/status/2138442524964659466
 
 ## Run
 
